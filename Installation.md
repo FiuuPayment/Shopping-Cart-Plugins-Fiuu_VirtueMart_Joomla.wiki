@@ -2,11 +2,11 @@ Installations
 
 1. Download or clone this repository.
 
-2. Copy [molpay_joomla2.5_vm.zip](https://github.com/RazerMS/VirtueMart_Plugin/blob/master/distribution/molpay_joomla2.5_vm2.zip?raw=true) or [molpay_joomla3.3_vm3.zip](https://github.com/RazerMS/VirtueMart_Plugin/blob/master/distribution/molpay_joomla3.3_vm3.zip?raw=true) from distribution folder.
+2. Copy [molpay_joomla2.5_vm.zip](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_VirtueMart_Joomla/raw/refs/heads/master/distribution/molpay_joomla2.5_vm2.zip) or [molpay_joomla3.3_vm3.zip](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_VirtueMart_Joomla/raw/refs/heads/master/distribution/molpay_joomla3.3_vm3.zip) from distribution folder.
 
 3. Login into joomla administration panel and navigate to Extension -> Extension Manager.
 
-4. At field Upload Package File, Upload and Install the [molpay_joomla2.5_vm.zip](https://github.com/RazerMS/VirtueMart_Plugin/blob/master/distribution/molpay_joomla2.5_vm2.zip?raw=true) or [molpay_joomla3.3_vm3.zip](https://github.com/RazerMS/VirtueMart_Plugin/blob/master/distribution/molpay_joomla3.3_vm3.zip?raw=true).
+4. At field Upload Package File, Upload and Install the [molpay_joomla2.5_vm.zip](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_VirtueMart_Joomla/raw/refs/heads/master/distribution/molpay_joomla2.5_vm2.zip) or [molpay_joomla3.3_vm3.zip](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_VirtueMart_Joomla/raw/refs/heads/master/distribution/molpay_joomla3.3_vm3.zip).
 
 5. At the same page, click manage and find VMPAYMENT_MOLPAY from the list and ensure the status is enable (color green).
 
