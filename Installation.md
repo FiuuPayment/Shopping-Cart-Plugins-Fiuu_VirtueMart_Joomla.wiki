@@ -17,20 +17,32 @@ git clone https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_VirtueMart_J
 
 7. Click "New" button at the configuration menu (beside "EDIT").
 
-8. Please fill the required fields.  
-  - Payment Name : Fiuu
-  - Self alias : -empty-
-  - Publish : Yes
-  - Payment Description : -empty-
-  - Payment Method : Fiuu - Leading Payment Gateway in Southeast Asia
-  - Shopper Group : -ignore-
-  - List Order : -ignore-  
-  
-9. On the configuration tab, fill the required fields.
-  - Merchant ID
-  - Verify Key
-  - Secret Key
-  - Account Type : Sandbox for testing, Production for live payments
+8. Please fill the required fields.
+
+   | Field | Value | Required |
+   |---|---|---|
+   | Payment Name | Fiuu | Yes |
+   | Sef Alias | Leave blank | No |
+   | Published | Yes | Yes |
+   | Payment Description | Text shown to the buyer, or leave blank | No |
+   | Payment Method | Fiuu - Leading Payment Gateway in Southeast Asia | Yes |
+   | Shopper Group | Leave as default | No |
+   | List Order | Leave as default | No |
+
+9. Save, then fill the fields on the Configuration tab.
+
+   | Field | Value | Required |
+   |---|---|---|
+   | Merchant ID | From the Fiuu merchant portal | Yes |
+   | Verify Key | From the Fiuu merchant portal | Yes |
+   | Secret Key | From the Fiuu merchant portal | Yes |
+   | Enable Extended Vcode | Tick if multi-currency channels are enabled in your Fiuu merchant profile | No |
+   | Account Type | **Sandbox** for testing, **Production** for live payments | Yes |
+   | Order Status for Approved Payments | Confirmed (default) | No |
+   | Transaction declined | Cancelled (default) | No |
+   | Transaction held for review | Pending (default) | No |
+   | Minimum Amount | 1.01 (default) | No |
+   | Maximum Amount | 50000.00 (default) | No |
 
 10. Save the configuration and test with our sandbox account.
 
