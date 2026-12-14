@@ -1,35 +1,40 @@
 Installations
 
-1. Download or clone this repository.
+1. Clone this repository.
+```
+git clone https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_VirtueMart_Joomla.git
+```
 
-2. Copy [molpay_joomla2.5_vm.zip](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_VirtueMart_Joomla/raw/refs/heads/master/distribution/molpay_joomla2.5_vm2.zip) or [molpay_joomla3.3_vm3.zip](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_VirtueMart_Joomla/raw/refs/heads/master/distribution/molpay_joomla3.3_vm3.zip) from distribution folder.
+2. Copy the `molpay_joomla3.3_vm3/molpay` folder to your Joomla server. Skip this step if you cloned the repository on the server.
 
-3. Login into joomla administration panel and navigate to Extension -> Extension Manager.
+3. Login into joomla administration panel and navigate to Extensions -> Manage -> Install -> Install from Folder.
 
-4. At field Upload Package File, Upload and Install the [molpay_joomla2.5_vm.zip](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_VirtueMart_Joomla/raw/refs/heads/master/distribution/molpay_joomla2.5_vm2.zip) or [molpay_joomla3.3_vm3.zip](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_VirtueMart_Joomla/raw/refs/heads/master/distribution/molpay_joomla3.3_vm3.zip).
+4. Enter the full path to the `molpay` folder and click Check and Install.
 
-5. At the same page, click manage and find VMPAYMENT_MOLPAY from the list and ensure the status is enable (color green).
+5. At Extensions -> Manage, find "Fiuu - Leading Payment Gateway in Southeast Asia" from the list and ensure the status is enable (color green).
 
 6. Next, navigate to Components -> VirtueMart. Under shop sidebar menu, Click on the Payment Methods link.
 
 7. Click "New" button at the configuration menu (beside "EDIT").
 
 8. Please fill the required fields.  
-  - Payment Name : MOLPay
+  - Payment Name : Fiuu
   - Self alias : -empty-
   - Publish : Yes
-  - Payment Description : Malaysia Online Payment Gateway
-  - Payment Method : VM Payment plugin MOLPay
+  - Payment Description : -empty-
+  - Payment Method : Fiuu - Leading Payment Gateway in Southeast Asia
   - Shopper Group : -ignore-
   - List Order : -ignore-  
   
 9. On the configuration tab, fill the required fields.
-  - MOLPay Merchant ID
-  - MOLPay Verify Key
+  - Merchant ID
+  - Verify Key
+  - Secret Key
+  - Account Type : Sandbox for testing, Production for live payments
 
 10. Save the configuration and test with our sandbox account.
 
-11. Login into MOLPay Merchant Admin and set Callback URL <br><br>
+11. Login into Fiuu Merchant Portal and set Callback URL <br><br>
 CallbackURL:
 ```
 http://shoppingcarturl/index.php?option=com_virtuemart&view=pluginresponse&task=pluginresponsereceived
